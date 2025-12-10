@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RJ Manzanillo</title>
+
+    <!-- Harry Potter Font -->
+    <link href="https://fonts.cdnfonts.com/css/harry-potter" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Harry Potter', sans-serif;
+            background-image: url('hpbg.jpg'); /* Palitan kung kailangan */
+            background-size: cover;
+            background-attachment: fixed;
+            color: #ffd700;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 25px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            text-shadow: 0 0 10px #ffea00;
+            transform: scale(1.1);
+        }
+
+        section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+
+        .project-links a {
+            display: block;
+            font-size: 28px;
+            margin: 12px auto;
+            width: fit-content;
+            color: #fff;
+            background: #3a2d0e;
+            padding: 10px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+        .project-links a:hover {
+            background: #604a17;
+            box-shadow: 0 0 15px gold;
+        }
+
+        .gallery img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            margin: 10px;
+            border: 3px solid gold;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+        .gallery img:hover {
+            transform: scale(1.2);
+            box-shadow: 0 0 20px gold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Me</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+        <h1>RJ MANZANILLO</h1>
+        <p>Welcome Wizard! ✨ Step into my magical website.</p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h1>PROJECTS</h1>
+        <div class="project-links">
+            <a href="story.html">STORY OF THE BOOK</a>
+            <a href="bangus.html">HALO HALO</a>
+            <a href="mix and match.html">Mix and Match</a>
+            <a href="bike.html">BIKE</a>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h1>GALLERY</h1>
+        <div class="gallery">
+            <img src="R.JPG" alt="">
+            <img src="J.JPG" alt="">
+            <img src="M.JPG" alt="">
+            <img src="A.JPG" alt="">
+            <img src="N.JPG" alt="">
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+        <h1>ABOUT ME</h1>
+        <p>I am RJ Manzanillo – 18 years old! 🪄🐍</p>
+    </section>
+
+</body>
+</html>
